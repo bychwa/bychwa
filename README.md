@@ -33,38 +33,6 @@ I'm a **senior backend engineer** with **10+ years** building production systems
 - 📣 **DanAds** — Leading backend architecture for a multi-tenant self-service ads platform; built `dev-cli` to streamline local developer onboarding.
 - 🚀 **Anagon** — Co-founder & CTO: Kubernetes, Stripe Billing/Connect, and CI/CD for a brand-systems platform.
 
-> I enjoy the entire lifecycle: designing the data model and API contract, tuning the pipeline, taking the on-call rotation, and polishing the developer experience around all of it.
-
-
-## 📌 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔎 [kinu](https://github.com/bychwa/kinu)
-*Vector + text search on object storage.*
-
-Turbopuffer-shaped API, stateless query nodes, **two roundtrips per query**, and no server to babysit. Every query reports the exact **bytes fetched**—because a search engine that can't tell you what it read can't be improved.
-
-`Python` · `ANN` · `BM25` · `S3` · `MIT`
-
-</td>
-<td width="50%" valign="top">
-
-### 👨‍🍳 [kitchenbot](https://github.com/bychwa/kitchenbot)
-*A 6.85M-parameter cooking model trained from scratch in a weekend.*
-
-Tokenizer → pretrain → LoRA chat tune → terminal demo. The entire pipeline lives in one readable, installable package. Base + adapter on 🤗 Hub for ~27 MB total.
-
-`Python` · `PyTorch` · `LoRA` · `Hugging Face` · `Apache-2.0`
-
-</td>
-</tr>
-
-</table>
-
-
 ## 🛠️ Tech Stack
 
 | Domain | Tools & Technologies |
